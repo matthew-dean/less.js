@@ -30,20 +30,20 @@ importers:
   packages/less:
     dependencies:
       '@jesscss/compiler':
-        specifier: 2.0.0-alpha.32
-        version: 2.0.0-alpha.32(typescript@5.9.3)
+        specifier: 2.0.0-alpha.34
+        version: 2.0.0-alpha.34(typescript@5.9.3)
       '@jesscss/core':
-        specifier: 2.0.0-alpha.32
-        version: 2.0.0-alpha.32
+        specifier: 2.0.0-alpha.34
+        version: 2.0.0-alpha.34
       '@jesscss/plugin-less':
-        specifier: 2.0.0-alpha.32
-        version: 2.0.0-alpha.32(typescript@5.9.3)
+        specifier: 2.0.0-alpha.34
+        version: 2.0.0-alpha.34(typescript@5.9.3)
       '@jesscss/plugin-less-compat':
-        specifier: 2.0.0-alpha.32
-        version: 2.0.0-alpha.32
+        specifier: 2.0.0-alpha.34
+        version: 2.0.0-alpha.34
       '@jesscss/plugin-node-modules':
-        specifier: 2.0.0-alpha.32
-        version: 2.0.0-alpha.32
+        specifier: 2.0.0-alpha.34
+        version: 2.0.0-alpha.34
       parse-node-version:
         specifier: ^1.0.1
         version: 1.0.1
@@ -416,52 +416,56 @@ packages:
     resolution: {integrity: sha512-+Sg6GCR/wy1oSmQDFq4LQDAhm3ETKnorxN+y5nbLULOR3P0c14f2Wurzj3/xqPXtasLFfHd5iRFQ7AJt4KH2cw==}
     engines: {node: '>=8'}
 
-  '@jesscss/awaitable-pipe@2.0.0-alpha.32':
-    resolution: {integrity: sha512-9O9WrLUXUlIKoMU7lk0zbjM5Q4c/QwZb+752ewBWFyXkge+HTreZbdvnsMhYm6E2wlNwua5NjVn207pf0a7vQg==}
+  '@jesscss/awaitable-pipe@2.0.0-alpha.34':
+    resolution: {integrity: sha512-Dcy4rv/CGLgZrIU2b0A/lswnUsD3boE31++D9f0qR1CW9Kkrcu4F8YF/iV8iRQDl8Lo1X8EvjSWQN7E0fVGyhg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/compiler@2.0.0-alpha.32':
-    resolution: {integrity: sha512-BZzC5BTp9r5PsAUe3KkQRSeaEgwNhqJUgrHXRKjl5UY2xVo2tOLkKUjso7dj/V+AJ7LBP9oahGzjGm17/NhTJQ==}
+  '@jesscss/compiler@2.0.0-alpha.34':
+    resolution: {integrity: sha512-Gln2YAtK76SWPIhFnP/JOQq2GJz4fzIUYmNn3Q7YZrlfQVS/wOpJuwIveVRQqFeT5od9sH41JjAa3ROfUFzjBw==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/core@2.0.0-alpha.32':
-    resolution: {integrity: sha512-CqWugmhbrOAWbxJ3BAmq9ZhJPOsNB53lzwbfUa/rpBsZ29ROyejegUZH+LnucSHhvh7iBhmljWtiAA+hRsU1dg==}
+  '@jesscss/core@2.0.0-alpha.34':
+    resolution: {integrity: sha512-WnzRi/8OiL9vlt2cSI8g3Lhwy3AmuUtEg6LJIEPpXYmwT+FxRGYc3WCsF2ZY4m1yGkItrE8PtznAoYY6naXPig==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/css-parser@2.0.0-alpha.32':
-    resolution: {integrity: sha512-hcIDGdeFQQFWAE28D+e+X69oZhLxcCXmB2YAO82mGfPQUcOdKnx3tKfyz/YIRybeiimIqIPcOaBONs+X14OCEg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    peerDependencies:
-      '@jesscss/core': 2.0.0-alpha.32
-
-  '@jesscss/fns@2.0.0-alpha.32':
-    resolution: {integrity: sha512-234vLycgRW0cYc8hU2YdjrgF2+2uA/3U2KgT9CQG11qTjwpFjUMot7wZOStJaU2V73Qg4gUCw4Zu4UP8w55wJg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
-  '@jesscss/less-parser@2.0.0-alpha.32':
-    resolution: {integrity: sha512-B4Jk/hb3Zu0WdapRnUKSMjpTyLx86yo9H1UWvmg/HnJ3zFzvY4469yaV8sZqpot9iq7JENf82Lw63pqW2YhScw==}
+  '@jesscss/css-parser@2.0.0-alpha.34':
+    resolution: {integrity: sha512-SlPIo6b1ytjP48OYxWk9WiA3ZAARie7hAHrC4PZnZ0y9vKAr/Hb4qB6ZnZkqIFXb9c+03mhx7Xftu+5+ENMKXw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      '@jesscss/core': 2.0.0-alpha.32
+      '@jesscss/core': 2.0.0-alpha.34
 
-  '@jesscss/parser-shared@2.0.0-alpha.32':
-    resolution: {integrity: sha512-nhKZBHiWUgNp/MUuOy7f1uBQBvg76etlXWHnmCJmZyt+s4z21HDasY4hIvIV7o9awnqjmtJQTOpuw4iAFEuzww==}
+  '@jesscss/fns@2.0.0-alpha.34':
+    resolution: {integrity: sha512-RTnsltNFQ8adj3vgzr79fcVElKcdrbxI5m1Bfrk84REWd3Q6bVNHGkqfm/MOzG0sr3juP+CQ59fmWBbjGnOvSw==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/plugin-less-compat@2.0.0-alpha.32':
-    resolution: {integrity: sha512-Q82V2wNCFW2SRz52WpH2jYDUulADK54tf0aHqypaPmf548lLfxO4N1Lxp0fvBmwZPFCpP55kDHn3RqA46K8Oow==}
+  '@jesscss/less-parser@2.0.0-alpha.34':
+    resolution: {integrity: sha512-BbkqylbugmIPzVqCgckiOYq1u/ZCjeMUBNcIuEnumdbvdaya5tsdKy8Fa0nQxmlwULaZ7lOIGHuTQ2E6L7pmfQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@jesscss/core': 2.0.0-alpha.34
+
+  '@jesscss/parser-shared@2.0.0-alpha.34':
+    resolution: {integrity: sha512-EFNp3Ns2KK8NN9iXvdspkQ49Iyh29kad5cnLhSNN2IlRkIPYEcctXj1+HKgLYU8rEhmTxCEPoghV80p7O3AHPg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/plugin-less@2.0.0-alpha.32':
-    resolution: {integrity: sha512-ms3kWXIysXUnhpdsxj34CP17Gk75Yn3mG4xf2Hb9WlkLKCEZvUzbbD/+BtJafXTzZofEF4UQ9LTTrhjVVqb0PQ==}
+  '@jesscss/patch-css@2.0.0-alpha.34':
+    resolution: {integrity: sha512-ZN40WFOuVSlIf/40uQpdFY74widtTcs/S7js1QTurJ/0GJQy3b3RlbT4CwamB6Tmxu58CbZWBDrFX2Qyq5kYqw==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/plugin-node-modules@2.0.0-alpha.32':
-    resolution: {integrity: sha512-j5Lt9u2Kcpwc3Dm8KamZARg53h1j9Eb0PcfeuBwrrovAautZn/dO9PeJVlE6AHE9/bfXQPS15jBf6tHxMSQhPg==}
+  '@jesscss/plugin-less-compat@2.0.0-alpha.34':
+    resolution: {integrity: sha512-N7c1J2uDud0nEUovplXRVMbMH2l+iZ5YyWpNzxUmc/4CqADaBwyOIpDmkpxh+c5/+D8W55F2vCiDmyZ8j2z3zQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@jesscss/style-resolver@2.0.0-alpha.32':
-    resolution: {integrity: sha512-Em41ixTZhVO5k5AoNm7tw8OLe7vredpEN9I3imO0mimmVl+WpB7McgOt+kkpAhxreIef5ZYszZ7eOtHkAsbU4A==}
+  '@jesscss/plugin-less@2.0.0-alpha.34':
+    resolution: {integrity: sha512-p1U5Hg645IX1VVcxtIyeYsAhPx+eBNxxaF1WBYHPN/Wpkgl+yF9O/ABvL8tA3DqpblbdkKsCs51ic4mhndPNCA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
+  '@jesscss/plugin-node-modules@2.0.0-alpha.34':
+    resolution: {integrity: sha512-yi8FTumg24IOPZ2SXRNcPKmFRDNjfSGXNOZw9iyn/P9t1oi0G4P2jUzf2UbZFLuWXG5OXuws2iR23Ss1qGAF+Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
+  '@jesscss/style-resolver@2.0.0-alpha.34':
+    resolution: {integrity: sha512-fWWmbFmqchY2wdY87PG9B6VpZ7AFkonskTWC6liiQbxipSQjW2n+PqUwa69NVavwqSGXEeHf+bgOUGkbzrQcog==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@jest/diff-sequences@30.0.1':
@@ -1114,9 +1118,6 @@ packages:
   benny@3.7.1:
     resolution: {integrity: sha512-USzYxODdVfOS7JuQq/L0naxB788dWCiUgUTxvN+WLPt/JfcDURNNj8kN/N+uK6PDvuR67/9/55cVKGPleFQINA==}
     engines: {node: '>=12'}
-
-  big.js@7.0.1:
-    resolution: {integrity: sha512-iFgV784tD8kq4ccF1xtNMZnXeZzVuXWWM+ERFzKQjv+A5G9HC8CY3DuV45vgzFFcW+u2tIvmF95+AzWgs6BjCg==}
 
   bl@0.9.5:
     resolution: {integrity: sha512-njlCs8XLBIK7LCChTWfzWuIAxkpmmLXcL7/igCofFT1B039Sz0IPnAmosN5QaO22lU4qr8LcUz2ojUlE6pLkRQ==}
@@ -2555,8 +2556,8 @@ packages:
     resolution: {integrity: sha512-3YHlOa/JgH6Mnpr05jP9eDG254US9ek25LyIxZlDItp2iJtwyaXQb57lBYLdT3MowkUFYEV2XXNAYIPlESvJlA==}
     engines: {node: '>= 0.10'}
 
-  parseman@0.61.3:
-    resolution: {integrity: sha512-G+jg8bOQ8InHG6IYdEJfLaUsjYIh4mHeB717MM4u0l7WHNoLJb8q0W59poJyKr7K+unmhretSwCiejnX5vR6mg==}
+  parseman@0.62.0:
+    resolution: {integrity: sha512-z0ZZhcJglFsdzBgoLTR0v06jPkNiW+lwqNif38ukIm4BbA8Sx7RN7XAWTw9N4a4TJzg+M4yqfIGQwHA0jPpmMw==}
     engines: {node: ^20.19.0 || >=22.13.0}
     hasBin: true
 
@@ -3044,8 +3045,8 @@ packages:
     resolution: {integrity: sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==}
     engines: {node: '>=8'}
 
-  styles-config@2.0.0-alpha.32:
-    resolution: {integrity: sha512-AW/D1+3ckP8OQ3XoE2yCcVUfG62HvZUdHOMsZeJupXlvHxoMBjo2QZwzl7Ik4F43zn4tvsO0EBOwWavBcoLBkw==}
+  styles-config@2.0.0-alpha.34:
+    resolution: {integrity: sha512-vEMEMUGpNhd8XaVyY0Rb5H1E+9N6fgvVKHaSnQZA2s4Uy2SQhE/b6XAQpkXpw8Lw8gL138E8NeNR26aH/q/pag==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   superstruct@1.0.3:
@@ -3559,75 +3560,76 @@ snapshots:
 
   '@istanbuljs/schema@0.1.6': {}
 
-  '@jesscss/awaitable-pipe@2.0.0-alpha.32': {}
+  '@jesscss/awaitable-pipe@2.0.0-alpha.34': {}
 
-  '@jesscss/compiler@2.0.0-alpha.32(typescript@5.9.3)':
+  '@jesscss/compiler@2.0.0-alpha.34(typescript@5.9.3)':
     dependencies:
-      '@jesscss/core': 2.0.0-alpha.32
+      '@jesscss/core': 2.0.0-alpha.34
       linecraft: 0.2.8
-      styles-config: 2.0.0-alpha.32(typescript@5.9.3)
+      styles-config: 2.0.0-alpha.34(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
 
-  '@jesscss/core@2.0.0-alpha.32':
+  '@jesscss/core@2.0.0-alpha.34':
     dependencies:
-      '@jesscss/awaitable-pipe': 2.0.0-alpha.32
+      '@jesscss/awaitable-pipe': 2.0.0-alpha.34
+      '@jesscss/patch-css': 2.0.0-alpha.34
       '@jridgewell/gen-mapping': 0.3.13
       '@ungap/set-methods': 0.1.1
-      big.js: 7.0.1
       chalk: 4.1.2
-      color-name: 2.0.2
 
-  '@jesscss/css-parser@2.0.0-alpha.32(@jesscss/core@2.0.0-alpha.32)':
+  '@jesscss/css-parser@2.0.0-alpha.34(@jesscss/core@2.0.0-alpha.34)':
     dependencies:
-      '@jesscss/core': 2.0.0-alpha.32
-      '@jesscss/parser-shared': 2.0.0-alpha.32
-      parseman: 0.61.3
+      '@jesscss/core': 2.0.0-alpha.34
+      '@jesscss/parser-shared': 2.0.0-alpha.34
+      parseman: 0.62.0
 
-  '@jesscss/fns@2.0.0-alpha.32':
+  '@jesscss/fns@2.0.0-alpha.34':
     dependencies:
-      '@jesscss/awaitable-pipe': 2.0.0-alpha.32
-      '@jesscss/core': 2.0.0-alpha.32
-      big.js: 7.0.1
+      '@jesscss/awaitable-pipe': 2.0.0-alpha.34
+      '@jesscss/core': 2.0.0-alpha.34
+      '@jesscss/patch-css': 2.0.0-alpha.34
       color-name: 2.0.2
       lodash-es: 4.18.1
       superstruct: 1.0.3
 
-  '@jesscss/less-parser@2.0.0-alpha.32(@jesscss/core@2.0.0-alpha.32)':
+  '@jesscss/less-parser@2.0.0-alpha.34(@jesscss/core@2.0.0-alpha.34)':
     dependencies:
-      '@jesscss/core': 2.0.0-alpha.32
-      '@jesscss/css-parser': 2.0.0-alpha.32(@jesscss/core@2.0.0-alpha.32)
-      '@jesscss/parser-shared': 2.0.0-alpha.32
-      parseman: 0.61.3
+      '@jesscss/core': 2.0.0-alpha.34
+      '@jesscss/css-parser': 2.0.0-alpha.34(@jesscss/core@2.0.0-alpha.34)
+      '@jesscss/parser-shared': 2.0.0-alpha.34
+      parseman: 0.62.0
 
-  '@jesscss/parser-shared@2.0.0-alpha.32':
+  '@jesscss/parser-shared@2.0.0-alpha.34':
     dependencies:
-      parseman: 0.61.3
+      parseman: 0.62.0
 
-  '@jesscss/plugin-less-compat@2.0.0-alpha.32':
-    dependencies:
-      '@jesscss/awaitable-pipe': 2.0.0-alpha.32
-      '@jesscss/core': 2.0.0-alpha.32
-      '@jesscss/less-parser': 2.0.0-alpha.32(@jesscss/core@2.0.0-alpha.32)
-      '@jesscss/plugin-node-modules': 2.0.0-alpha.32
+  '@jesscss/patch-css@2.0.0-alpha.34': {}
 
-  '@jesscss/plugin-less@2.0.0-alpha.32(typescript@5.9.3)':
+  '@jesscss/plugin-less-compat@2.0.0-alpha.34':
     dependencies:
-      '@jesscss/core': 2.0.0-alpha.32
-      '@jesscss/fns': 2.0.0-alpha.32
-      '@jesscss/less-parser': 2.0.0-alpha.32(@jesscss/core@2.0.0-alpha.32)
-      '@jesscss/plugin-less-compat': 2.0.0-alpha.32
-      '@jesscss/style-resolver': 2.0.0-alpha.32
-      styles-config: 2.0.0-alpha.32(typescript@5.9.3)
+      '@jesscss/awaitable-pipe': 2.0.0-alpha.34
+      '@jesscss/core': 2.0.0-alpha.34
+      '@jesscss/less-parser': 2.0.0-alpha.34(@jesscss/core@2.0.0-alpha.34)
+      '@jesscss/plugin-node-modules': 2.0.0-alpha.34
+
+  '@jesscss/plugin-less@2.0.0-alpha.34(typescript@5.9.3)':
+    dependencies:
+      '@jesscss/core': 2.0.0-alpha.34
+      '@jesscss/fns': 2.0.0-alpha.34
+      '@jesscss/less-parser': 2.0.0-alpha.34(@jesscss/core@2.0.0-alpha.34)
+      '@jesscss/plugin-less-compat': 2.0.0-alpha.34
+      '@jesscss/style-resolver': 2.0.0-alpha.34
+      styles-config: 2.0.0-alpha.34(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
 
-  '@jesscss/plugin-node-modules@2.0.0-alpha.32':
+  '@jesscss/plugin-node-modules@2.0.0-alpha.34':
     dependencies:
-      '@jesscss/core': 2.0.0-alpha.32
-      '@jesscss/fns': 2.0.0-alpha.32
+      '@jesscss/core': 2.0.0-alpha.34
+      '@jesscss/fns': 2.0.0-alpha.34
 
-  '@jesscss/style-resolver@2.0.0-alpha.32': {}
+  '@jesscss/style-resolver@2.0.0-alpha.34': {}
 
   '@jest/diff-sequences@30.0.1': {}
 
@@ -4227,8 +4229,6 @@ snapshots:
       json2csv: 5.0.7
       kleur: 4.1.5
       log-update: 4.0.0
-
-  big.js@7.0.1: {}
 
   bl@0.9.5:
     dependencies:
@@ -5823,7 +5823,7 @@ snapshots:
 
   parse-node-version@1.0.1: {}
 
-  parseman@0.61.3:
+  parseman@0.62.0:
     dependencies:
       linecraft: 0.2.6
       magic-string: 0.30.21
@@ -6329,9 +6329,9 @@ snapshots:
 
   strip-json-comments@3.1.1: {}
 
-  styles-config@2.0.0-alpha.32(typescript@5.9.3):
+  styles-config@2.0.0-alpha.34(typescript@5.9.3):
     dependencies:
-      '@jesscss/core': 2.0.0-alpha.32
+      '@jesscss/core': 2.0.0-alpha.34
       cosmiconfig: 9.0.2(typescript@5.9.3)
       picomatch: 4.0.5
     transitivePeerDependencies:
