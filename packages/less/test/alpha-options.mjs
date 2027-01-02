@@ -377,7 +377,10 @@ required.render('.a{}').then(({ css }) => css.length);
 /** An error says each thing once, and a byte order mark is not part of the stylesheet. */
 async function testErrorMessages() {
     const message = (source, install) => less.render(source, { plugins: [{ install }] }).then(() => '', (error) => error.message);
-    assert.equal(await message('.a { b: c; }', () => { throw new Error('inst'); }), 'inst');
+    assert.equal(await message('.a { b: c; }', () => { throw new Error('inst'); }), 'Plugin "plugins[0]" could not be loaded: inst');
+    write('script.less', 'globalThis.ranStylesheet = true; export const a = 1;');
+    await assert.rejects(less.render('@use "./script.less";', { filename: path.join(dir, 'main.less') }), /"script\.less" is a stylesheet, not a module/);
+    assert.equal(globalThis.ranStylesheet, undefined, '@use never runs a stylesheet');
     assert.equal((await message('.a { b: c; }', (_less, manager) => manager.addPreProcessor({}))).split('addPreProcessor').length, 2);
     const threw = await message('.a { b: boom(); }', (_less, _manager, functions) => functions.add('boom', () => { throw new Error('bad thing'); }));
     assert.match(threw, /bad thing/);

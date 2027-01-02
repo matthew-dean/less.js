@@ -346,9 +346,7 @@ export function renderErrorMessage(diagnostic) {
   const { message = 'Less render failed', reason, note } = diagnostic ?? {};
   // `Import "a" could not be loaded: <why>` already says why.
   const why = message.split(': ').slice(1).join(': ');
-  let text = reason && !(why && reason.includes(why)) ? `${message.replace(/\.$/, '')}: ${reason}` : message;
-  // `Plugin "a" uses b(), which is not supported`, with a reason that says it again and more.
-  if (reason?.startsWith(message.split(',')[0])) text = reason;
+  const text = reason && !(why && reason.includes(why)) ? `${message.replace(/\.$/, '')}: ${reason}` : message;
   // The stack of a plugin's function stays on `jessErrors`.
   return note && !note.includes('\n    at ') ? `${text.replace(/\.$/, '')}. ${note}` : text;
 }

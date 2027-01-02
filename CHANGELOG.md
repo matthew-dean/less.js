@@ -16,6 +16,14 @@ Install it with `npm install less@alpha`.
 - `lessc --lint` and `--verbose` report every warning. One that repeats in many places was
   counted after the first five. `less.render()` has `verbose: true`.
 - An error about a plugin loaded by `lessc` names the plugin.
+- **Security: `@use` on a stylesheet is an error.** Since alpha.12, `@use "./x.less"` ran a
+  `.less` file that held JavaScript. Load a stylesheet with `@compose` or `@import`.
+- A `styles.config` file inside an installed package never runs.
+- **A smaller install:** 75 packages where there were 111.
+- `:extend()` matches `[type="text"]` and `[type='text']` as the same selector.
+- `compress` writes `12px/1.5` and `:not(.a,.b)` without the spaces.
+- An error about an import or a plugin that cannot load gives the cause once.
+- Moves to Jess alpha.44.
 
 ### v5.0.0-alpha.25 (2027-01-02)
 
