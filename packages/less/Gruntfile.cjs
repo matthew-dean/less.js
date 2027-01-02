@@ -202,7 +202,7 @@ module.exports = function(grunt) {
                 command: 'node build/rollup.js --browser --out=./tmp/browser/less.min.js'
             },
             test: {
-                command: 'node test/test-es6.js && node test/test-cjs.cjs && node test/exports/import-patterns.cjs && node test/exports/webpack-browser.cjs && node test/index.js'
+                command: 'node test/test-es6.js && node test/parse-time.js && node test/test-cjs.cjs && node test/exports/import-patterns.cjs && node test/exports/webpack-browser.cjs && node test/index.js'
             },
             testcjs: {
                 command: 'node test/test-cjs-suite.cjs'
